@@ -1,0 +1,11 @@
+streamlit>=1.32.0
+streamlit-lightweight-charts>=0.7.0
+ccxt>=4.2.0
+smartmoneyconcepts>=0.0.16
+pandas>=2.0.0
+numpy>=1.24.0
+pandas_ta>=0.3.14b
+vectorbt>=0.26.1
+plotly>=5.18.0
+requests>=2.31.0
+pytz>=2024.1
